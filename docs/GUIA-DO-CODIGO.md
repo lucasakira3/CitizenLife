@@ -1,6 +1,6 @@
 # Guia do código do Citizen Life
 
-Este guia é para o grupo estudar o projeto antes da entrega e da apresentação. A regra da Global Solution é clara: código gerado com IA só vale se o grupo entende e consegue explicar. Leia com o código aberto ao lado.
+Este guia explica como o projeto funciona, parte por parte. Leia com o código aberto ao lado.
 
 ---
 
@@ -158,6 +158,3 @@ O `main`: cria os objetos na ordem DAO, depois Service, depois Servidor, passand
 4. **O custo** de cada aresta é o tempo: comprimento dividido pela velocidade da classe da via (veículos) ou do modal (pedestre e bicicleta). Veículos não andam na contramão; pedestre e bicicleta não entram em via expressa.
 5. **A rota mais segura** multiplica o custo das vias com ocorrência de risco moderado (6×), alto (25×) ou crítico (80×) para o modal. O caminho só passa por elas quando não há alternativa razoável.
 6. **O risco** é sempre calculado no Java: o front descobre quais vias do banco a rota percorre (pelo mesmo casamento de nomes do mapa) e chama `POST /api/rotas/avaliar`.
-
-
-

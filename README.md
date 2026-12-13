@@ -17,7 +17,7 @@ com o risco do caminho calculado para o seu meio de transporte.
 
 Global Solution 2026/2 · tema **CitizenTech** · Engenharia de Software FIAP (2ESOA)
 
-**[▶ Vídeo pitch](#)** _(cole aqui o link público)_ · **[Como executar](#-como-executar)** · **[Guia do código](docs/GUIA-DO-CODIGO.md)**
+**[Como executar](#como-executar)** · **[Guia do código](docs/GUIA-DO-CODIGO.md)**
 
 <br />
 
@@ -29,71 +29,71 @@ Global Solution 2026/2 · tema **CitizenTech** · Engenharia de Software FIAP (2
 
 ## Sumário
 
-- [O problema](#-o-problema)
-- [A solução](#-a-solução)
-- [Telas](#-telas)
-- [A regra do risco](#-a-regra-do-risco)
-- [ODS da ONU](#-ods-da-onu)
-- [Como executar](#-como-executar)
-- [Tecnologias e arquitetura](#-tecnologias-e-arquitetura)
-- [Banco de dados](#-banco-de-dados)
-- [Diagramas](#-diagramas)
-- [Identidade visual](#-identidade-visual)
-- [Próximos passos](#-próximos-passos)
-- [Validação com pessoas reais](#-validação-com-pessoas-reais)
-- [Integrantes e uso de IA](#-integrantes-e-uso-de-ia)
+- [O problema](#o-problema)
+- [A solução](#a-solução)
+- [Telas](#telas)
+- [A regra do risco](#a-regra-do-risco)
+- [ODS da ONU](#ods-da-onu)
+- [Como executar](#como-executar)
+- [Tecnologias e arquitetura](#tecnologias-e-arquitetura)
+- [Banco de dados](#banco-de-dados)
+- [Diagramas](#diagramas)
+- [Identidade visual](#identidade-visual)
+- [Próximos passos](#próximos-passos)
+- [Validação com pessoas reais](#validação-com-pessoas-reais)
+- [Integrantes](#integrantes)
 
 ---
 
-## 🧭 O problema
+## O problema
 
 A informação que o cidadão usa para viver a cidade está espalhada: o trânsito num aplicativo, os alagamentos no noticiário, a feira e o posto de saúde no site da prefeitura, cada um com uma linguagem.
 
 E ela costuma ser igual para todo mundo, quando não deveria. **O mesmo alagamento é lentidão para quem está de carro e risco de queda para quem está de moto, a pé ou de bicicleta.**
 
-## 💡 A solução
+## A solução
 
 O Citizen Life reúne seis pilares da vida na cidade. Cada um começa por uma **primeira consulta**: a resposta que mais ajuda no dia a dia.
 
-| | Pilar | Primeira consulta | |
-|:-:|---|---|:-:|
-| 🧭 | **Mobilidade** | Rota segura e mapa de riscos | ✅ **pronto** |
-| 🎓 | **Educação** | Vagas e cursos gratuitos | ✅ **pronto** |
-| 🍴 | **Alimentação** | Feiras livres por dia e por zona | ✅ **pronto** |
-| 🛡️ | **Segurança** | Onde pedir ajuda perto de você | ✅ **pronto** |
-| 🏠 | **Habitação** | Programas de moradia para você | ✅ **pronto** |
-| 🌳 | **Lazer** | Programação gratuita por região | ✅ **pronto** |
+| Pilar | Primeira consulta |
+|---|---|
+| **Mobilidade** | Rota segura e mapa de riscos |
+| **Educação** | Vagas e cursos gratuitos |
+| **Alimentação** | Feiras livres por dia e por zona |
+| **Segurança** | Onde pedir ajuda perto de você |
+| **Habitação** | Programas de moradia para você |
+| **Lazer** | Programação gratuita por região |
 
 Na **Mobilidade**, o cidadão:
 
-- 🗺️ **planeja a rota** da saída ao destino e escolhe como vai (carro, moto, ônibus, aplicativo, a pé ou bicicleta). Recebe a rota **mais rápida** e a **mais segura**, que desvia das vias perigosas para aquele meio de transporte;
-- 🚨 **vê o mapa de riscos**: São Paulo em 3D com as ocorrências ativas (alagamento, acidente, queda de árvore, semáforo apagado, deslizamento, via bloqueada, insegurança) na cor do risco;
-- 👤 **guarda tudo no perfil**: rotas do dia a dia com alertas, o meio de transporte e endereços como casa e trabalho, que viram atalhos na hora de planejar.
+- **planeja a rota** da saída ao destino e escolhe como vai (carro, moto, ônibus, aplicativo, a pé ou bicicleta). Recebe a rota **mais rápida** e a **mais segura**, que desvia das vias perigosas para aquele meio de transporte;
+- **vê o mapa de riscos**: São Paulo em 3D com as ocorrências ativas (alagamento, acidente, queda de árvore, semáforo apagado, deslizamento, via bloqueada, insegurança) na cor do risco;
+- **guarda tudo no perfil**: rotas do dia a dia com alertas, o meio de transporte e endereços como casa e trabalho, que viram atalhos na hora de planejar.
 
 Na **Alimentação**, o cidadão:
 
-- 🥬 **vê as feiras livres** da cidade, com rua, zona, dia da semana e horário;
-- ⭐ **favorita as feiras** que frequenta e, ao entrar, vê se tem **feira favorita hoje**.
+- **vê as feiras livres** da cidade, com rua, zona, dia da semana e horário;
+- **favorita as feiras** que frequenta e, ao entrar, vê se tem **feira favorita hoje**.
 
 Na **Segurança**, o cidadão:
 
-- 📞 **liga para a emergência** com um toque (190, 192, 193, 153 e 180), sempre no topo da página;
-- 🛡️ **encontra onde pedir ajuda**: delegacias, Delegacia da Mulher, bases da PM e da Guarda Civil, saúde 24h e centros de acolhimento, com filtro por zona e por tipo e o selo **"Aberto agora"** (calculado no Java pelo horário de São Paulo);
-- 🏠 **vê os 3 pontos mais perto de casa**, medidos a partir do endereço salvo na Mobilidade;
-- 🗺️ **liga os pontos de apoio no mapa de riscos**: cada um vira um pino 3D na cor do tipo, com o detalhe e o botão de ligar;
-- 🚔 **recebe ajuda sugerida na rota**: quando o caminho passa por uma ocorrência de **insegurança**, o sistema indica a delegacia, base da PM ou da Guarda Civil mais perto daquele trecho (de preferência aberta agora) e marca no mapa;
-- 👥 **guarda contatos de emergência** no perfil (até 5), com link para ligar.
+- **liga para a emergência** com um toque (190, 192, 193, 153 e 180), sempre no topo da página;
+- **encontra onde pedir ajuda**: delegacias, Delegacia da Mulher, bases da PM e da Guarda Civil, saúde 24h e centros de acolhimento, com filtro por zona e por tipo e o selo **"Aberto agora"** (calculado no Java pelo horário de São Paulo);
+- **vê os 3 pontos mais perto de casa**, medidos a partir do endereço salvo na Mobilidade;
+- **liga os pontos de apoio no mapa de riscos**: cada um vira um pino 3D na cor do tipo, com o detalhe e o botão de ligar;
+- **recebe ajuda sugerida na rota**: quando o caminho passa por uma ocorrência de **insegurança**, o sistema indica a delegacia, base da PM ou da Guarda Civil mais perto daquele trecho (de preferência aberta agora) e marca no mapa;
+- **guarda contatos de emergência** no perfil (até 5), com link para ligar.
 
 No **Lazer**, o cidadão:
 
-- 🎟️ **vê a programação gratuita** dos próximos 7 ou 14 dias (esporte, cultura, música, infantil, cinema e oficinas), com filtro por zona e categoria e o selo **"Acontecendo agora"**;
-- 🌳 **encontra parques, praças, CEUs, centros culturais, bibliotecas e centros esportivos**, com o "aberto agora" e os 3 mais perto de casa;
-- 📅 **marca "Eu vou"** e acompanha a **agenda** no perfil (até 20 eventos; evento que já acabou não entra);
-- 🗺️ **liga os lugares de lazer no mapa** e abre cada um com a programação e o "Como chegar".
+- **vê a programação gratuita** dos próximos 7 ou 14 dias (esporte, cultura, música, infantil, cinema e oficinas), com filtro por zona e categoria e o selo **"Acontecendo agora"**;
+- **encontra parques, praças, CEUs, centros culturais, bibliotecas e centros esportivos**, com o "aberto agora" e os 3 mais perto de casa;
+- **marca "Eu vou"** e acompanha a **agenda** no perfil (até 20 eventos; evento que já acabou não entra);
+- **liga os lugares de lazer no mapa** e abre cada um com a programação e o "Como chegar".
 
 ---
 
-## 📱 Telas
+## Telas
 
 <table>
   <tr>
@@ -157,7 +157,7 @@ As telas validam os campos antes de enviar e mostram o erro ao lado de cada camp
 
 ---
 
-## 🎯 A regra do risco
+## A regra do risco
 
 O coração da Mobilidade: o risco de cada ocorrência depende de **como a pessoa está se locomovendo**.
 
@@ -165,12 +165,12 @@ O coração da Mobilidade: o risco de cada ocorrência depende de **como a pesso
 risco = gravidade (1 a 5) × peso do tipo (1,0 a 2,0) × exposição do modal (0,5 a 1,8)
 ```
 
-| | Faixa | Risco | Gera alerta? |
-|:-:|---|---|:-:|
-| 🟢 | Baixo | abaixo de 4 | não |
-| 🟡 | Moderado | de 4 a 6,9 | sim |
-| 🟠 | Alto | de 7 a 9,9 | sim |
-| 🔴 | Crítico | 10 ou mais | sim |
+| Faixa | Risco | Gera alerta? |
+|---|---|:-:|
+| Baixo | abaixo de 4 | não |
+| Moderado | de 4 a 6,9 | sim |
+| Alto | de 7 a 9,9 | sim |
+| Crítico | 10 ou mais | sim |
 
 > **Exemplo dos dados de demonstração:** o alagamento de gravidade 3 na Radial Leste vale **3,6 (baixo)** para o Bruno, que passa de carro, e **8,1 (alto)** para a Ana, que passa de moto.
 
@@ -178,7 +178,7 @@ Os pesos e a matriz de exposição estão em [`Ocorrencia.java`](backend/src/mai
 
 ---
 
-## 🌍 ODS da ONU
+## ODS da ONU
 
 | ODS | Como o Citizen Life contribui |
 |---|---|
@@ -189,7 +189,7 @@ Os pesos e a matriz de exposição estão em [`Ocorrencia.java`](backend/src/mai
 
 ---
 
-## 🚀 Como executar
+## Como executar
 
 > **Resumo:** rode `sql/script.sql` no Oracle, configure `backend/db.properties`, suba a API (`mvnw compile exec:java`) e o site (`npm run dev`).
 
@@ -270,14 +270,14 @@ Planejar rota e ver o mapa não exigem conta. Para salvar rotas e endereços, cr
 
 | Conta | Anda de | Para que serve na demonstração |
 |---|---|---|
-| ana.souza@exemplo.com | 🏍️ moto | Alerta **alto** do alagamento na Radial Leste, que fica na rota "Casa para o trabalho" |
-| bruno.lima@exemplo.com | 🚗 carro | Passa pela mesma Radial Leste, mas o risco para ele é **baixo** |
-| elisa.ferreira@exemplo.com | 🚶 a pé | Semáforo apagado na Consolação, no caminho até o metrô |
-| felipe.rocha@exemplo.com | 🚲 bicicleta | Rota pela Rebouças e pela Faria Lima |
+| ana.souza@exemplo.com | moto | Alerta **alto** do alagamento na Radial Leste, que fica na rota "Casa para o trabalho" |
+| bruno.lima@exemplo.com | carro | Passa pela mesma Radial Leste, mas o risco para ele é **baixo** |
+| elisa.ferreira@exemplo.com | a pé | Semáforo apagado na Consolação, no caminho até o metrô |
+| felipe.rocha@exemplo.com | bicicleta | Rota pela Rebouças e pela Faria Lima |
 
 ---
 
-## 🧱 Tecnologias e arquitetura
+## Tecnologias e arquitetura
 
 | Camada | Tecnologia |
 |---|---|
@@ -413,7 +413,7 @@ O mapa vem do [OpenStreetMap](https://www.openstreetmap.org/copyright) (© colab
 
 ---
 
-## 🗄️ Banco de dados
+## Banco de dados
 
 **15 tabelas** com prefixo `CL_`, três delas associativas N:N (`CL_ROTA_VIA`, `CL_CIDADAO_FEIRA` e `CL_CIDADAO_EVENTO`).
 
@@ -439,7 +439,7 @@ Todas as constraints têm nome explícito (`PK_`, `FK_`, `UK_`, `CK_`), os IDs u
 
 ---
 
-## 📐 Diagramas
+## Diagramas
 
 <p align="center">
   <img src="docs/diagrama-er.png" alt="Diagrama entidade-relacionamento com as 15 tabelas" width="860" />
@@ -456,7 +456,7 @@ Os diagramas por camada mostram só o que é público e os atributos do modelo (
 
 ---
 
-## 🎨 Identidade visual
+## Identidade visual
 
 <p>
   <img src="https://img.shields.io/badge/%20-%23FAF7F0-FAF7F0?style=flat-square" alt="#FAF7F0" />
@@ -477,7 +477,7 @@ Os diagramas por camada mostram só o que é público e os atributos do modelo (
 
 ---
 
-## 🔭 Próximos passos
+## Próximos passos
 
 - **Lazer:** programação real a partir da agenda cultural e esportiva da Prefeitura, e lembrete no dia do evento marcado na agenda.
 - **Segurança:** pontos de apoio com dados abertos da Prefeitura e da SSP (endereço e horário reais) e rota a pé até o ponto sugerido.
@@ -485,7 +485,7 @@ Os diagramas por camada mostram só o que é público e os atributos do modelo (
 
 ---
 
-## 🗣️ Validação com pessoas reais
+## Validação com pessoas reais
 
 _Preencher com as conversas feitas pelo grupo: quem foi ouvido (perfil e meio de transporte), o que disse e o que mudou no projeto por causa disso._
 
@@ -495,16 +495,9 @@ _Preencher com as conversas feitas pelo grupo: quem foi ouvido (perfil e meio de
 
 ---
 
-## 👥 Integrantes e uso de IA
+## Integrantes
 
-Os integrantes estão em [`integrantes.txt`](integrantes.txt).
-
-| Ferramenta | Para que foi usada |
-|---|---|
-| GitHub Copilot | Estrutura inicial do projeto, depois substituída integralmente. |
-| Claude Code (Anthropic) | Backend Java (camadas, JDBC, regras de risco, tratamento de erros e a organização enxuta das classes), script Oracle, front-end React, identidade visual, geração dos diagramas a partir do código, testes da API e esta documentação. |
-
-O código produzido com apoio de IA foi revisado e testado pelo grupo, que é responsável por todo o conteúdo entregue. O [guia do código](docs/GUIA-DO-CODIGO.md) explica cada parte do sistema.
+Os integrantes estão em [`integrantes.txt`](integrantes.txt). O [guia do código](docs/GUIA-DO-CODIGO.md) explica cada parte do sistema.
 
 <div align="center">
 <br />
